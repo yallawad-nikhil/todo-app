@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Modern To-Do App</title>
+
+    <!-- Bootstrap Icons -->
+
+    <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- CSS -->
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="todo-app">
+
+            <!-- Heading -->
+
+            <h1>My To-Do List</h1>
+
+            <p class="subtitle">
+                Stay organized, stay productive.
+            </p>
+
+            <!-- Input -->
+
+            <div class="row">
+
+                <input type="text"
+                    id="input-box"
+                    placeholder="Add a new task...">
+
+                <button onclick="addTask()">
+
+                    <i class="bi bi-plus-lg"></i>
+
+                    Add Task
+
+                </button>
+
+            </div>
+
+            <!-- Task List -->
+
+            <ul id="list-container">
+
+            </ul>
+
+            <!-- Footer -->
+
+            <div class="todo-footer">
+
+                <div class="task-count">
+
+                    <i class="bi bi-list-task"></i>
+
+                    <span id="task-stats">
+                        0 of 0 tasks completed
+                    </span>
+
+                </div>
+
+                <button class="clear-btn"
+                    onclick="clearAllTasks()">
+
+                    <i class="bi bi-trash"></i>
+
+                    Clear All
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- JavaScript -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
